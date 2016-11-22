@@ -8,7 +8,13 @@ To get on the ScribbleDrone beta you must be an avid drone operator. You must al
 
 # Takeoff and In-flight Scribbles
 
-ScribbleDrone can operate
+ScribbleDrone can operate in full autonomous mode from takeoff to landing. We don't use this mode very often, so we recommend taking off and controlling your aircraft before launching a mission. After you takeoff you can then create a scribble and begin the mission.
+
+# ScribbleDrone Process
+
+The following is the process we currently use for ScribbleDrone:
+
+1. 
 
 # Scribbling
 
