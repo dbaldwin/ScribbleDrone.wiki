@@ -1,6 +1,6 @@
 # Overview
 
-Welcome to the ScribbleDrone beta. ScribbleDrone is a free, open-source app for DJI aircraft that allows users to scribble a pattern on a map and have their drone autonomously fly that pattern. The app's intent is to allow photographers to capture appealing light paintings with their DJI drone. We do not encourage the use of ScribbleDrone at night and recommend flying after dawn and before dusk. Make sure to consult your local regulations to confirm you are flying within the guidelines. Currently ScribbleDrone has been tested on DJI Phantom 3, DJI Phantom 4, and DJI Mavic Pro. ScribbleDrone should work just fine with the DJI Inspire 1, although it has not been tested. Right now we only support iOS devices. If you'd like to sign up for the beta you can do so here:
+Welcome to the ScribbleDrone beta. ScribbleDrone is a free, open-source app for DJI aircraft that allows users to scribble a pattern on a map and have their drone autonomously fly that pattern. The app's intent is to allow photographers to capture appealing light paintings with their DJI drone. Currently ScribbleDrone has been tested on DJI Phantom 3, DJI Phantom 4, and DJI Mavic Pro. ScribbleDrone should work just fine with the DJI Inspire 1, although it has not been tested. Right now we only support iOS devices. If you'd like to sign up for the beta you can do so here:
 
 [http://tinyurl.com/ovybq6o&h=cAQEEupFz](http://tinyurl.com/ovybq6o&h=cAQEEupFz)
 
